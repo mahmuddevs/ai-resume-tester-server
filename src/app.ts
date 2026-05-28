@@ -25,6 +25,8 @@ app.use(
 app.use(express.json());
 // Parse cookies
 app.use(cookieParser());
+app.use('/uploads', express.static('uploads'));
+
 // Morgan logging
 const morganStream = {
   write: (message: string) => logger.info(message.trim()),

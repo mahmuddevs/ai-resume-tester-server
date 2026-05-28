@@ -20,4 +20,5 @@ export const env = {
   cookieExpirationTime: process.env.REFRESH_TOKEN_EXPIRATION || '7d',
   hashSaltRounds: Number(process.env.HASH_SALT_ROUNDS || 10),
   googleClientId: required("GOOGLE_CLIENT_ID"),
+  geminiModel: process.env.GEMINI_MODEL || "gemini-2.5-flash",
 };
