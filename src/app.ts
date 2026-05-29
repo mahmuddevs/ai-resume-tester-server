@@ -15,7 +15,7 @@ const app = express();
 // CORS setup
 app.use(
   cors({
-    origin: "http://localhost:5173",
+    origin: ["https://resufactor-ai.netlify.app", "http://localhost:5173"],
     credentials: true,
     methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
     allowedHeaders: ["Content-Type", "Authorization"],
@@ -40,6 +40,9 @@ if (process.env.NODE_ENV === "development") {
 // -----------------------------
 // Routes
 // -----------------------------
+app.get("/", (req: Request, res: Response) => {
+  res.send("Server is Running");
+});
 app.use("/api", router);
 
 // -----------------------------
