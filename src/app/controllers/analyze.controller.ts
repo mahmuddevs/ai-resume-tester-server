@@ -20,8 +20,6 @@ const analyzeResume = async (req: Request, res: Response) => {
   try {
     const { jobDescription } = req.body;
 
-
-
     let analysisResult;
     try {
       analysisResult = await runWorker<{
